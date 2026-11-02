@@ -56,10 +56,13 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-10-31T095417.yml:
+  kin/checks-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -116,6 +119,15 @@ artifacts:
   kin/score-2026-10-31T095417.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-01T171331.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-01T200237.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/aviation-edge-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -161,6 +173,9 @@ artifacts:
   packages/aviation-edge-packages.yml:
     method: searched
     evidence: declared in the artifact
+  patterns/aviation-edge-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/aviation-edge-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -169,6 +184,9 @@ artifacts:
     evidence: no authorship recorded
   rate-limits/aviation-edge-rate-limits.yml:
     method: searched
+    evidence: declared in the artifact
+  rules/aviation-edge-rules.yml:
+    method: generated
     evidence: declared in the artifact
   sandbox/aviation-edge-sandbox.yml:
     method: searched
@@ -190,6 +208,9 @@ artifacts:
     evidence: declared in the artifact
   skills/aviation-edge-track-live-flights.md:
     method: generated
+    evidence: declared in the artifact
+  sla/aviation-edge-sla.yml:
+    method: searched
     evidence: declared in the artifact
   well-known/aviation-edge-well-known.yml:
     method: unknown
