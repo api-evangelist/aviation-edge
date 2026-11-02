@@ -1,0 +1,92 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://aviation-edge.com/premium-api/
+sources:
+- https://aviation-edge.com/premium-api/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: developer-api
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Developer
+published: true
+note: Discounted first-month prices shown ($ 7, $ 15, $ 39 /month) alongside regular monthly rates of
+  299$/599$/1499$ which apply after the initial test month. Top tier is contact-only.
+plan_count: 4
+currency: USD
+plans:
+- name: Developer
+  price_text: $ 299
+  price: 299
+  currency: USD
+  period: month
+  unit: calls
+  included_quota: 30 000 calls per month
+- name: Business
+  price_text: $ 599
+  price: 599
+  currency: USD
+  period: month
+  unit: calls
+  included_quota: 100 000 calls per month
+- name: Business Gold
+  price_text: $ 1499
+  price: 1499
+  currency: USD
+  period: month
+  unit: calls
+  included_quota: 500 000 calls per month
+- name: Unlimited Data
+  price_text: Contact
+  period: none
+  included_quota: Unlimited calls per month
+rate_limit_statements:
+- 30 000 calls per month
+- 100 000 calls per month
+- 500 000 calls per month
+- Unlimited calls per month
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  units:
+  - request
+  plans:
+  - name: Developer
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: Business
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: Business Gold
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: Unlimited Data
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
