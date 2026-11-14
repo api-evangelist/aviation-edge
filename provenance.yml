@@ -5,9 +5,18 @@ artifacts:
   agentic-access/aviation-edge-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/aviation-edge-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/aviation-edge-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/aviation-edge-real-time-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -44,8 +53,14 @@ artifacts:
   conventions/aviation-edge-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/aviation-edge-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/aviation-edge-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/aviation-edge-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/aviation-edge-problem-types.yml:
     method: unknown
@@ -59,10 +74,16 @@ artifacts:
   heartbeat/2026-11-02.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -128,6 +149,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/aviation-edge-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -182,6 +206,9 @@ artifacts:
   plans/aviation-edge-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/aviation-edge-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/aviation-edge-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -211,6 +238,9 @@ artifacts:
     evidence: declared in the artifact
   sla/aviation-edge-sla.yml:
     method: searched
+    evidence: declared in the artifact
+  terms/aviation-edge-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/aviation-edge-well-known.yml:
     method: unknown
